@@ -1,0 +1,21 @@
+---
+title: "Penguins body mass analysis"
+format: html
+---
+
+This is text.
+
+Below this is a code chunk and output. 
+
+```{r}
+#| echo: false
+library(tidyverse)
+library(palmerpenguins)
+
+penguins |> 
+  select(species, island, sex)
+
+penguins |> 
+  ggplot(aes(x = body_mass_g)) +
+  geom_histogram()
+```
